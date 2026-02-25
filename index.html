@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BYJU'S - The Learning App | Online Learning Programs</title>
+    <meta name="description" content="India's largest online learning platform. Learn from India's best teachers with engaging video lessons, personalized learning, and live classes for K-12, competitive exams, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-byju">BYJU'S</span>
+                <span class="logo-tagline">The Learning App</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#courses" class="nav-link">Courses</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-outline" id="loginBtn">Log In</button>
+                <button class="btn btn-primary" id="signupBtn">Sign Up Free</button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content" data-animate="fade-right">
+                <div class="hero-badge">🏆 India's #1 Learning Platform</div>
+                <h1 class="hero-title">
+                    Learn From <span class="gradient-text">India's Best</span> Teachers
+                </h1>
+                <p class="hero-subtitle">
+                    Fall in love with learning. Engaging video lessons, personalized learning paths, 
+                    and expert teachers — everything you need to ace your exams and build lifelong skills.
+                </p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary btn-lg">
+                        <i class="fas fa-rocket"></i> Start Learning Free
+                    </button>
+                    <button class="btn btn-glass btn-lg" id="watchDemoBtn">
+                        <i class="fas fa-play-circle"></i> Watch Demo
+                    </button>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-avatars">
+                        <div class="avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">A</div>
+                        <div class="avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">S</div>
+                        <div class="avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">R</div>
+                        <div class="avatar" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">P</div>
+                    </div>
+                    <p class="trust-text"><strong>1,50,000+</strong> students joined this week</p>
+                </div>
+            </div>
+            <div class="hero-visual" data-animate="fade-left">
+                <div class="hero-card-stack">
+                    <div class="hero-card hero-card-1">
+                        <div class="card-icon"><i class="fas fa-atom"></i></div>
+                        <h4>Physics</h4>
+                        <p>Motion & Forces</p>
+                        <div class="card-progress"><div class="progress-fill" style="width:78%"></div></div>
+                    </div>
+                    <div class="hero-card hero-card-2">
+                        <div class="card-icon"><i class="fas fa-flask"></i></div>
+                        <h4>Chemistry</h4>
+                        <p>Organic Reactions</p>
+                        <div class="card-progress"><div class="progress-fill" style="width:65%"></div></div>
+                    </div>
+                    <div class="hero-card hero-card-3">
+                        <div class="card-icon"><i class="fas fa-square-root-variable"></i></div>
+                        <h4>Mathematics</h4>
+                        <p>Calculus</p>
+                        <div class="card-progress"><div class="progress-fill" style="width:90%"></div></div>
+                    </div>
+                    <div class="hero-floating-badge badge-1">
+                        <i class="fas fa-star"></i> 4.8 Rating
+                    </div>
+                    <div class="hero-floating-badge badge-2">
+                        <i class="fas fa-users"></i> 15Cr+ Students
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,50 1440,60 L1440,120 L0,120 Z" fill="var(--bg-primary)"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ========== STATS BAR ========== -->
+    <section class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-animate="fade-up">
+                    <div class="stat-icon"><i class="fas fa-user-graduate"></i></div>
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-suffix">Cr+</div>
+                    <div class="stat-label">Students</div>
+                </div>
+                <div class="stat-item" data-animate="fade-up" style="--delay: 0.1s">
+                    <div class="stat-icon"><i class="fas fa-book-open"></i></div>
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Courses</div>
+                </div>
+                <div class="stat-item" data-animate="fade-up" style="--delay: 0.2s">
+                    <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <div class="stat-number" data-target="10000">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Expert Teachers</div>
+                </div>
+                <div class="stat-item" data-animate="fade-up" style="--delay: 0.3s">
+                    <div class="stat-icon"><i class="fas fa-globe-asia"></i></div>
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Countries</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== COURSES SECTION ========== -->
+    <section class="courses" id="courses">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-badge">📚 Our Programs</span>
+                <h2 class="section-title">Explore Our <span class="gradient-text">Courses</span></h2>
+                <p class="section-subtitle">From foundational classes to competitive exams, we've got your learning journey covered.</p>
+            </div>
+            <div class="courses-grid">
+                <!-- Course Card 1 -->
+                <div class="course-card" data-animate="fade-up" style="--delay: 0s">
+                    <div class="course-card-glow"></div>
+                    <div class="course-icon" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3 class="course-title">Classes 1-3</h3>
+                    <p class="course-desc">Build strong foundations with fun, interactive Disney-themed lessons for young learners.</p>
+                    <div class="course-meta">
+                        <span><i class="fas fa-video"></i> 200+ Videos</span>
+                        <span><i class="fas fa-gamepad"></i> Interactive</span>
+                    </div>
+                    <a href="#" class="course-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Course Card 2 -->
+                <div class="course-card" data-animate="fade-up" style="--delay: 0.1s">
+                    <div class="course-card-glow"></div>
+                    <div class="course-icon" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <h3 class="course-title">Classes 4-7</h3>
+                    <p class="course-desc">Master concepts with visually rich, engaging video lessons across Maths and Science.</p>
+                    <div class="course-meta">
+                        <span><i class="fas fa-video"></i> 500+ Videos</span>
+                        <span><i class="fas fa-tasks"></i> Adaptive</span>
+                    </div>
+                    <a href="#" class="course-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Course Card 3 -->
+                <div class="course-card" data-animate="fade-up" style="--delay: 0.2s">
+                    <div class="course-card-glow"></div>
+                    <div class="course-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="course-title">Classes 8-10</h3>
+                    <p class="course-desc">Board exam ready! Comprehensive curriculum for CBSE, ICSE, and State Boards.</p>
+                    <div class="course-meta">
+                        <span><i class="fas fa-video"></i> 800+ Videos</span>
+                        <span><i class="fas fa-file-alt"></i> Test Prep</span>
+                    </div>
+                    <a href="#" class="course-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Course Card 4 -->
+                <div class="course-card" data-animate="fade-up" style="--delay: 0.3s">
+                    <div class="course-card-glow"></div>
+                    <div class="course-icon" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3 class="course-title">Classes 11-12</h3>
+                    <p class="course-desc">Advanced learning for Science & Commerce streams with in-depth board prep.</p>
+                    <div class="course-meta">
+                        <span><i class="fas fa-video"></i> 1000+ Videos</span>
+                        <span><i class="fas fa-chart-line"></i> Analytics</span>
+                    </div>
+                    <a href="#" class="course-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Course Card 5 -->
+                <div class="course-card" data-animate="fade-up" style="--delay: 0.4s">
+                    <div class="course-card-glow"></div>
+                    <div class="course-icon" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="course-title">JEE / NEET</h3>
+                    <p class="course-desc">Crack India's toughest exams with structured courses by top IITians and Doctors.</p>
+                    <div class="course-meta">
+                        <span><i class="fas fa-video"></i> 2000+ Videos</span>
+                        <span><i class="fas fa-bullseye"></i> Mock Tests</span>
+                    </div>
+                    <a href="#" class="course-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Course Card 6 -->
+                <div class="course-card" data-animate="fade-up" style="--delay: 0.5s">
+                    <div class="course-card-glow"></div>
+                    <div class="course-icon" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="course-title">UPSC / IAS</h3>
+                    <p class="course-desc">Comprehensive civil services preparation with current affairs and answer writing.</p>
+                    <div class="course-meta">
+                        <span><i class="fas fa-video"></i> 1500+ Videos</span>
+                        <span><i class="fas fa-newspaper"></i> Daily News</span>
+                    </div>
+                    <a href="#" class="course-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURES SECTION ========== -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-badge">✨ Why BYJU'S</span>
+                <h2 class="section-title">The <span class="gradient-text">BYJU'S Advantage</span></h2>
+                <p class="section-subtitle">Discover what makes millions of students choose BYJU'S for their learning journey.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-animate="fade-up" style="--delay: 0s">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon"><i class="fas fa-play-circle"></i></div>
+                    </div>
+                    <h3>Engaging Video Lessons</h3>
+                    <p>Learn complex concepts through visually rich, cinematic-quality video lessons crafted by India's best educators.</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" style="--delay: 0.1s">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon"><i class="fas fa-brain"></i></div>
+                    </div>
+                    <h3>Personalized Learning</h3>
+                    <p>Adaptive learning paths powered by AI that adjust to each student's pace and learning style.</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" style="--delay: 0.2s">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon"><i class="fas fa-satellite-dish"></i></div>
+                    </div>
+                    <h3>Live Classes</h3>
+                    <p>Interact with top teachers in real-time. Ask doubts, participate in polls, and learn collaboratively.</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" style="--delay: 0.3s">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon"><i class="fas fa-clipboard-check"></i></div>
+                    </div>
+                    <h3>Tests & Assessments</h3>
+                    <p>Regular quizzes, chapter tests, and full-length mock exams with detailed analytics and performance tracking.</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" style="--delay: 0.4s">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    </div>
+                    <h3>24/7 Doubt Resolution</h3>
+                    <p>Get your doubts cleared instantly by expert mentors anytime, anywhere — no question left unanswered.</p>
+                </div>
+                <div class="feature-card" data-animate="fade-up" style="--delay: 0.5s">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
+                    </div>
+                    <h3>Learn Anywhere</h3>
+                    <p>Download lessons for offline learning. Study on your phone, tablet, or laptop — wherever you are.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS SECTION ========== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-badge">💬 Success Stories</span>
+                <h2 class="section-title">What Our <span class="gradient-text">Students Say</span></h2>
+                <p class="section-subtitle">Hear from students who transformed their learning journey with BYJU'S.</p>
+            </div>
+            <div class="testimonial-carousel" data-animate="fade-up">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">BYJU'S completely changed the way I study. The video lessons make even the hardest topics feel simple. I scored 98% in my boards!</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">A</div>
+                            <div class="author-info">
+                                <h4>Ananya Sharma</h4>
+                                <p>Class 12, CBSE — 98.4%</p>
+                            </div>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">The JEE preparation course is phenomenal. Structured, detailed, and the mock tests really prepared me. I got AIR 342 in JEE Advanced!</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">R</div>
+                            <div class="author-info">
+                                <h4>Rahul Menon</h4>
+                                <p>JEE Advanced — AIR 342</p>
+                            </div>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">My daughter loves the Disney-themed learning modules! She actually looks forward to her study time now. Best investment we made in her education.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">P</div>
+                            <div class="author-info">
+                                <h4>Priya Patel</h4>
+                                <p>Parent — Class 3 Student</p>
+                            </div>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 4 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">NEET preparation was incredibly tough until I found BYJU'S. The biology video lessons are world-class. Secured a seat at AIIMS Delhi!</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">V</div>
+                            <div class="author-info">
+                                <h4>Vikram Singh</h4>
+                                <p>NEET — AIIMS Delhi</p>
+                            </div>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 5 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">The UPSC program helped me stay consistent with my preparation. The daily current affairs and test series are incredibly well structured.</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #fa709a, #fee140);">M</div>
+                            <div class="author-info">
+                                <h4>Meera Krishnan</h4>
+                                <p>UPSC CSE 2024 — AIR 78</p>
+                            </div>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev-btn" id="prevBtn" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <button class="carousel-btn next-btn" id="nextBtn" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA / APP DOWNLOAD SECTION ========== -->
+    <section class="cta-section" id="download">
+        <div class="container">
+            <div class="cta-card" data-animate="fade-up">
+                <div class="cta-bg-elements">
+                    <div class="cta-circle cta-circle-1"></div>
+                    <div class="cta-circle cta-circle-2"></div>
+                    <div class="cta-circle cta-circle-3"></div>
+                </div>
+                <div class="cta-content">
+                    <h2>Start Your Learning Journey Today</h2>
+                    <p>Download the BYJU'S app and get access to free classes, video lessons, and daily practice tests.</p>
+                    <div class="cta-buttons">
+                        <a href="#" class="store-btn">
+                            <i class="fab fa-google-play"></i>
+                            <div>
+                                <small>GET IT ON</small>
+                                <strong>Google Play</strong>
+                            </div>
+                        </a>
+                        <a href="#" class="store-btn">
+                            <i class="fab fa-apple"></i>
+                            <div>
+                                <small>Download on the</small>
+                                <strong>App Store</strong>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="cta-stats">
+                        <div class="cta-stat">
+                            <strong>4.6★</strong>
+                            <span>App Rating</span>
+                        </div>
+                        <div class="cta-stat-divider"></div>
+                        <div class="cta-stat">
+                            <strong>10Cr+</strong>
+                            <span>Downloads</span>
+                        </div>
+                        <div class="cta-stat-divider"></div>
+                        <div class="cta-stat">
+                            <strong>#1</strong>
+                            <span>Education App</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT / NEWSLETTER ========== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-badge">📧 Stay Updated</span>
+                <h2 class="section-title">Get <span class="gradient-text">Free Resources</span></h2>
+                <p class="section-subtitle">Subscribe to get free study material, exam tips, and exclusive offers delivered to your inbox.</p>
+            </div>
+            <div class="newsletter-form" data-animate="fade-up">
+                <form id="newsletterForm">
+                    <div class="form-group">
+                        <input type="email" placeholder="Enter your email address" id="emailInput" required>
+                        <button type="submit" class="btn btn-primary">
+                            Subscribe <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <p class="form-note">Join 50 lakh+ students. No spam, unsubscribe anytime.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-byju">BYJU'S</span>
+                        <span class="logo-tagline">The Learning App</span>
+                    </a>
+                    <p>India's largest ed-tech company, making learning engaging, effective, and enjoyable for students across the world.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="#">Classes 1-3</a></li>
+                        <li><a href="#">Classes 4-7</a></li>
+                        <li><a href="#">Classes 8-10</a></li>
+                        <li><a href="#">Classes 11-12</a></li>
+                        <li><a href="#">JEE Preparation</a></li>
+                        <li><a href="#">NEET Preparation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BYJU'S. All rights reserved. Made with ❤️ for education.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== LOGIN MODAL ========== -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal">
+            <button class="modal-close" id="closeLoginModal"><i class="fas fa-times"></i></button>
+            <h2>Welcome Back!</h2>
+            <p>Log in to continue your learning journey.</p>
+            <form id="loginForm">
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Log In</button>
+                <p class="modal-footer-text">Don't have an account? <a href="#" id="switchToSignup">Sign Up</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========== SIGNUP MODAL ========== -->
+    <div class="modal-overlay" id="signupModal">
+        <div class="modal">
+            <button class="modal-close" id="closeSignupModal"><i class="fas fa-times"></i></button>
+            <h2>Join BYJU'S</h2>
+            <p>Start your free learning journey today.</p>
+            <form id="signupForm">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-phone"></i>
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Create Password" required>
+                </div>
+                <div class="input-group select-group">
+                    <i class="fas fa-graduation-cap"></i>
+                    <select required>
+                        <option value="" disabled selected>Select Class / Exam</option>
+                        <option>Class 1-3</option>
+                        <option>Class 4-7</option>
+                        <option>Class 8-10</option>
+                        <option>Class 11-12</option>
+                        <option>JEE</option>
+                        <option>NEET</option>
+                        <option>UPSC</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Create Free Account</button>
+                <p class="modal-footer-text">Already have an account? <a href="#" id="switchToLogin">Log In</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========== VIDEO DEMO MODAL ========== -->
+    <div class="modal-overlay" id="videoModal">
+        <div class="modal modal-video">
+            <button class="modal-close" id="closeVideoModal"><i class="fas fa-times"></i></button>
+            <div class="video-placeholder">
+                <div class="video-play-icon"><i class="fas fa-play"></i></div>
+                <p>BYJU'S Learning Experience Demo</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
